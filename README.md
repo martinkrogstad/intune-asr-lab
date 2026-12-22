@@ -106,7 +106,11 @@ These read-only scripts adapt the commands above for repeat checks. Run them fro
 - [Get-AsrStatus.ps1](scripts/Get-AsrStatus.ps1) looks up the rule ID and reads the action at the same array index. It distinguishes a missing rule from an explicitly disabled rule.
 - [Get-AsrEvents.ps1](scripts/Get-AsrEvents.ps1) checks the last 24 hours by default. It looks for the exact rule ID and path in the event data. Adjust `-Since` for older tests. If no matches appear, inspect the raw log using the query in section 3 with `Id = 1121, 1122`.
 
-The screenshots show the original interactive commands. The helper scripts have not been run on this VM.
+The screenshots show the original interactive commands. Both PowerShell scripts were successfully tested on the
+Windows 11 lab VM after rollback.
+
+- [ASR event analysis results](screenshots/12-asr-events-script.png)
+- [Defender and ASR status results](screenshots/13-asr-status-script.png)
 
 ## Microsoft Learn
 
